@@ -3,71 +3,71 @@
       xmlns:opds="http://opds-spec.org/2010/catalog">
   <id>https://codenestduo.github.io/featured-ebooks/</id>
   <title>CodeNestDuo Featured Ebooks</title>
-  <updated>2025-10-12T20:31:48Z</updated>
+  <updated>2025-10-12T20:35:14Z</updated>
   <author>
     <name>CodeNestDuo</name>
   </author>
   <entry>
     <title>The Kama Sutra in 200 positions</title>
-    <id>https://codenestduo.github.io/featured-ebooks/ebooks/The-Kama-Sutra-in-200-positions.epub</id>
-    <updated>2025-10-12T20:31:48Z</updated>
-    <link href="https://codenestduo.github.io/featured-ebooks/ebooks/The-Kama-Sutra-in-200-positions.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition"/>
-    <link href="https://codenestduo.github.io/featured-ebooks/ebooks/The-Kama-Sutra-in-200-positions.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition/open-access"/>
-    <link href="https://codenestduo.github.io/featured-ebooks/images/The-Kama-Sutra-in-200-positions.jpeg" rel="http://opds-spec.org/image" type="image/jpeg"/>
+    <id>https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/The-Kama-Sutra-in-200-positions.epub</id>
+    <updated>2025-10-12T20:35:13Z</updated>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/The-Kama-Sutra-in-200-positions.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition"/>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/The-Kama-Sutra-in-200-positions.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition/open-access"/>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/images/The-Kama-Sutra-in-200-positions.jpeg" rel="http://opds-spec.org/image" type="image/jpeg"/>
   </entry>
   <entry>
     <title>edwin arnold_bhagavad gita</title>
-    <id>https://codenestduo.github.io/featured-ebooks/ebooks/edwin-arnold_bhagavad-gita.epub</id>
-    <updated>2025-10-12T20:31:48Z</updated>
-    <link href="https://codenestduo.github.io/featured-ebooks/ebooks/edwin-arnold_bhagavad-gita.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition"/>
-    <link href="https://codenestduo.github.io/featured-ebooks/ebooks/edwin-arnold_bhagavad-gita.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition/open-access"/>
-    <link href="https://codenestduo.github.io/featured-ebooks/images/edwin-arnold_bhagavad-gita.jpeg" rel="http://opds-spec.org/image" type="image/jpeg"/>
+    <id>https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/edwin-arnold_bhagavad-gita.epub</id>
+    <updated>2025-10-12T20:35:13Z</updated>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/edwin-arnold_bhagavad-gita.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition"/>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/edwin-arnold_bhagavad-gita.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition/open-access"/>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/images/edwin-arnold_bhagavad-gita.jpeg" rel="http://opds-spec.org/image" type="image/jpeg"/>
   </entry>
   <entry>
     <title>inazo nitobe_bushido the soul of japan</title>
-    <id>https://codenestduo.github.io/featured-ebooks/ebooks/inazo-nitobe_bushido-the-soul-of-japan.epub</id>
-    <updated>2025-10-12T20:31:48Z</updated>
-    <link href="https://codenestduo.github.io/featured-ebooks/ebooks/inazo-nitobe_bushido-the-soul-of-japan.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition"/>
-    <link href="https://codenestduo.github.io/featured-ebooks/ebooks/inazo-nitobe_bushido-the-soul-of-japan.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition/open-access"/>
-    <link href="https://codenestduo.github.io/featured-ebooks/images/inazo-nitobe_bushido-the-soul-of-japan.jpeg" rel="http://opds-spec.org/image" type="image/jpeg"/>
+    <id>https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/inazo-nitobe_bushido-the-soul-of-japan.epub</id>
+    <updated>2025-10-12T20:35:13Z</updated>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/inazo-nitobe_bushido-the-soul-of-japan.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition"/>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/inazo-nitobe_bushido-the-soul-of-japan.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition/open-access"/>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/images/inazo-nitobe_bushido-the-soul-of-japan.jpeg" rel="http://opds-spec.org/image" type="image/jpeg"/>
   </entry>
   <entry>
     <title>marcus aurelius_meditations</title>
-    <id>https://codenestduo.github.io/featured-ebooks/ebooks/marcus-aurelius_meditations.epub</id>
-    <updated>2025-10-12T20:31:48Z</updated>
-    <link href="https://codenestduo.github.io/featured-ebooks/ebooks/marcus-aurelius_meditations.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition"/>
-    <link href="https://codenestduo.github.io/featured-ebooks/ebooks/marcus-aurelius_meditations.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition/open-access"/>
-    <link href="https://codenestduo.github.io/featured-ebooks/images/marcus-aurelius_meditations.jpeg" rel="http://opds-spec.org/image" type="image/jpeg"/>
+    <id>https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/marcus-aurelius_meditations.epub</id>
+    <updated>2025-10-12T20:35:14Z</updated>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/marcus-aurelius_meditations.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition"/>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/marcus-aurelius_meditations.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition/open-access"/>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/images/marcus-aurelius_meditations.jpeg" rel="http://opds-spec.org/image" type="image/jpeg"/>
   </entry>
   <entry>
     <title>romesh c dutt_ramayana and mahabharata</title>
-    <id>https://codenestduo.github.io/featured-ebooks/ebooks/romesh-c-dutt_ramayana-and-mahabharata.epub</id>
-    <updated>2025-10-12T20:31:48Z</updated>
-    <link href="https://codenestduo.github.io/featured-ebooks/ebooks/romesh-c-dutt_ramayana-and-mahabharata.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition"/>
-    <link href="https://codenestduo.github.io/featured-ebooks/ebooks/romesh-c-dutt_ramayana-and-mahabharata.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition/open-access"/>
-    <link href="https://codenestduo.github.io/featured-ebooks/images/romesh-c-dutt_ramayana-and-mahabharata.jpeg" rel="http://opds-spec.org/image" type="image/jpeg"/>
+    <id>https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/romesh-c-dutt_ramayana-and-mahabharata.epub</id>
+    <updated>2025-10-12T20:35:14Z</updated>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/romesh-c-dutt_ramayana-and-mahabharata.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition"/>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/romesh-c-dutt_ramayana-and-mahabharata.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition/open-access"/>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/images/romesh-c-dutt_ramayana-and-mahabharata.jpeg" rel="http://opds-spec.org/image" type="image/jpeg"/>
   </entry>
   <entry>
     <title>sun tzu_art of war</title>
-    <id>https://codenestduo.github.io/featured-ebooks/ebooks/sun-tzu_art-of-war.epub</id>
-    <updated>2025-10-12T20:31:48Z</updated>
-    <link href="https://codenestduo.github.io/featured-ebooks/ebooks/sun-tzu_art-of-war.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition"/>
-    <link href="https://codenestduo.github.io/featured-ebooks/ebooks/sun-tzu_art-of-war.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition/open-access"/>
-    <link href="https://codenestduo.github.io/featured-ebooks/images/sun-tzu_art-of-war.jpeg" rel="http://opds-spec.org/image" type="image/jpeg"/>
+    <id>https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/sun-tzu_art-of-war.epub</id>
+    <updated>2025-10-12T20:35:14Z</updated>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/sun-tzu_art-of-war.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition"/>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/sun-tzu_art-of-war.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition/open-access"/>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/images/sun-tzu_art-of-war.jpeg" rel="http://opds-spec.org/image" type="image/jpeg"/>
   </entry>
   <entry>
     <title>the complete works of william shakespeare</title>
-    <id>https://codenestduo.github.io/featured-ebooks/ebooks/the-complete-works-of-william-shakespeare.epub</id>
-    <updated>2025-10-12T20:31:48Z</updated>
-    <link href="https://codenestduo.github.io/featured-ebooks/ebooks/the-complete-works-of-william-shakespeare.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition"/>
-    <link href="https://codenestduo.github.io/featured-ebooks/ebooks/the-complete-works-of-william-shakespeare.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition/open-access"/>
+    <id>https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/the-complete-works-of-william-shakespeare.epub</id>
+    <updated>2025-10-12T20:35:14Z</updated>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/the-complete-works-of-william-shakespeare.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition"/>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/the-complete-works-of-william-shakespeare.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition/open-access"/>
   </entry>
   <entry>
     <title>w g aston_shinto the way of the gods</title>
-    <id>https://codenestduo.github.io/featured-ebooks/ebooks/w-g-aston_shinto-the-way-of-the-gods.epub</id>
-    <updated>2025-10-12T20:31:48Z</updated>
-    <link href="https://codenestduo.github.io/featured-ebooks/ebooks/w-g-aston_shinto-the-way-of-the-gods.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition"/>
-    <link href="https://codenestduo.github.io/featured-ebooks/ebooks/w-g-aston_shinto-the-way-of-the-gods.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition/open-access"/>
-    <link href="https://codenestduo.github.io/featured-ebooks/images/w-g-aston_shinto-the-way-of-the-gods.jpeg" rel="http://opds-spec.org/image" type="image/jpeg"/>
+    <id>https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/w-g-aston_shinto-the-way-of-the-gods.epub</id>
+    <updated>2025-10-12T20:35:14Z</updated>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/w-g-aston_shinto-the-way-of-the-gods.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition"/>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/w-g-aston_shinto-the-way-of-the-gods.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition/open-access"/>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/images/w-g-aston_shinto-the-way-of-the-gods.jpeg" rel="http://opds-spec.org/image" type="image/jpeg"/>
   </entry>
 </feed>
