@@ -3,7 +3,7 @@
       xmlns:opds="http://opds-spec.org/2010/catalog">
   <id>https://codenestduo.github.io/featured-ebooks/</id>
   <title>CodeNestDuo Featured Ebooks</title>
-  <updated>2025-10-12T22:04:40Z</updated>
+  <updated>2026-12-23T10:42:58Z</updated>
   <author><name>CodeNestDuo</name></author>
   <entry>
     <title>The Hound of the Baskervilles</title>
@@ -15,25 +15,77 @@
     <category term="detective-and-mystery-stories" label="Detective and mystery stories"/>
     <category term="blessing-and-cursing----fiction" label="Blessing and cursing -- Fiction"/>
     <category term="dartmoor-(england)----fiction" label="Dartmoor (England) -- Fiction"/>
-    <id>https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Mystery/arthur-conan-doyle-the-hound-of-the-baskervilles.epub</id>
-    <updated>2025-10-12T22:04:40Z</updated>
+    <id>https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Mystery/arthur-conan-doyle_the-hound-of-the-baskervilles.epub</id>
+    <updated>2026-12-23T10:42:57Z</updated>
     <summary>A famous detective investigates a mysterious and apparently supernatural threat to the heir of a wealthy Dartmoor estate.</summary>
-    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Mystery/arthur-conan-doyle-the-hound-of-the-baskervilles.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition"/>
-    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Mystery/arthur-conan-doyle-the-hound-of-the-baskervilles.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition/open-access"/>
-    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/images/arthur-conan-doyle-the-hound-of-the-baskervilles.jpg" rel="http://opds-spec.org/image" type="image/jpeg"/>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Mystery/arthur-conan-doyle_the-hound-of-the-baskervilles.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition/open-access"/>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/images/arthur-conan-doyle_the-hound-of-the-baskervilles.jpg" rel="http://opds-spec.org/image" type="image/jpeg"/>
   </entry>
   <entry>
-    <title>Short Science Fiction</title>
-    <author><name>Isaac Asimov</name></author>
-<category term="science-fiction" label="Science Fiction"/>
-    <category term="science-fiction" label="Science fiction"/>
-    <category term="short-stories" label="Short stories"/>
-    <id>https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Science%20Fiction/isaac-asimov_short-science-fiction.epub</id>
-    <updated>2025-10-12T22:04:40Z</updated>
-    <summary>A collection of short science fiction by Isaac Asimov, ordered by date of original publication.</summary>
-    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Science%20Fiction/isaac-asimov_short-science-fiction.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition"/>
-    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Science%20Fiction/isaac-asimov_short-science-fiction.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition/open-access"/>
-    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/images/isaac-asimov_short-science-fiction.jpg" rel="http://opds-spec.org/image" type="image/jpeg"/>
+    <title>The Wealth of Nations</title>
+    <author><name>Adam Smith</name></author>
+<category term="economics" label="Economics"/>
+    <category term="politics" label="Politics"/>
+    <category term="society" label="Society"/>
+    <id>https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Economics/adam-smith_wealth-of-nations.epub</id>
+    <updated>2026-12-23T10:42:57Z</updated>
+    <summary>&lt;div&gt;
+&lt;h2&gt;Description&lt;/h2&gt;
+&lt;p&gt;The Wealth of Nations (An Inquiry into the Nature and Causes of the Wealth of Nations) is a book by Adam Smith, first published in 1776. This foundational work in classical economics lays out the principles of free markets, division of labor, and the invisible hand that guides economic prosperity. Written during the Scottish Enlightenment, it explores the nature of wealth, production, and trade, profoundly influencing economic thought and policy. Smith’s insights remain as relevant today as they were over two centuries ago, offering timeless wisdom on the workings of economies and the role of individuals within them.&lt;/p&gt;&lt;/div&gt;</summary>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Economics/adam-smith_wealth-of-nations.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition/open-access"/>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/images/adam-smith_wealth-of-nations.jpg" rel="http://opds-spec.org/image" type="image/jpeg"/>
+  </entry>
+  <entry>
+    <title>The Communist Manifesto</title>
+    <author><name>Friedrich Engels</name></author>
+<category term="political-philosophy" label="Political Philosophy"/>
+    <id>https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Political%20Philosophy/karl-marx_the-communist-manifesto.epub</id>
+    <updated>2026-12-23T10:42:57Z</updated>
+    <summary>An EPUB edition of The Communist Manifesto by Friedrich Engels.</summary>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Political%20Philosophy/karl-marx_the-communist-manifesto.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition/open-access"/>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/images/karl-marx_the-communist-manifesto.jpg" rel="http://opds-spec.org/image" type="image/jpeg"/>
+  </entry>
+  <entry>
+    <title>The Prince</title>
+    <author><name>Niccolo Machiavelli</name></author>
+<category term="political-philosophy" label="Political Philosophy"/>
+    <category term="politics" label="Politics"/>
+    <id>https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Political%20Philosophy/niccolo-machiavelli_prince.epub</id>
+    <updated>2026-12-23T10:42:57Z</updated>
+    <summary>&lt;div&gt;
+&lt;h2&gt;Description&lt;/h2&gt;
+&lt;p&gt;The Prince by Niccolo Machiavelli was first published in 1532. It is a political treatise addressed to Lorenzo de&#x27; Medici, Duke of Urbino. One of the most famous of the author&#x27;s works, and the one that brought the term &#x27;Machiavellian&#x27; into use. It is written as a guide for new princes, and includes chapters on conquests by virtue, and by other people&#x27;s virtue, conquered kingdoms, obtaining principality&#x27;s through crimes and misdeeds and how a prince should perform all the wicked deeds he needs to do in one go so that his people will eventually forget them, defense and military, reputation and generousity, and more. At the time of it&#x27;s publication, the immorality in the book was considered shocking - given that Machiavelli basically teaches princes how to tyrannise their subjects. Of course, this was partly due to the era he lived in - a time of constant political instability and conflict. The influence the book has had throughout time, cannot be understated. People such as Thomas Cromwell, Henry VIII (in his turn towards Protestantism), and Charles V (a Catholic King), all owned the book. Interestingly enough, both Catholics and Protestants claimed that Machiavelli associated with their side. The founding fathers of the United States are known to have been influenced by The Prince, including Benjamin Franklin, James Madison, Thomas Jefferson, Alexander Hamilton and John Adams. Both Stalin and Mussolini read it, with the former annotating his copy, and the latter writing a discourse on it.&lt;/p&gt;
+&lt;p&gt;This book has 49,493 words, and was originally published in 1532. This translation by W. K. Marriott was published in 1908.&lt;/p&gt;
+&lt;p style=&quot;font-style: italic&quot;&gt;&lt;strong&gt;Production notes: &lt;/strong&gt;This edition of The Prince was published by Global Grey in 2021, and updated on the 21st January 2024. The artwork used for the cover is &#x27;Portrait of Lorenzo di Medici, Duke of Urbino&#x27; by Raphael.&lt;/p&gt;&lt;/div&gt;</summary>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Political%20Philosophy/niccolo-machiavelli_prince.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition/open-access"/>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/images/niccolo-machiavelli_prince.jpg" rel="http://opds-spec.org/image" type="image/jpeg"/>
+  </entry>
+  <entry>
+    <title>The Conquest of Bread</title>
+    <author><name>Peter Kropotkin</name></author>
+<category term="political-philosophy" label="Political Philosophy"/>
+    <category term="society-politics" label="Society-Politics"/>
+    <id>https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Political%20Philosophy/peter-kropotkin_conquest-of-bread.epub</id>
+    <updated>2026-12-23T10:42:57Z</updated>
+    <summary>&lt;div&gt;
+&lt;p&gt;&lt;em&gt;The Conquest of Bread&lt;/em&gt; is a book by Peter Kropotkin, first published in 1892. Written at the height of industrial capitalism and social unrest, this influential work lays out a clear and provocative vision of a society organized around mutual aid, cooperation, and the shared ownership of resources. Rather than treating poverty as inevitable, the book challenges the moral and economic foundations of wage labour, private property, and state authority.&lt;/p&gt;
+&lt;p&gt;Kropotkin examines how wealth is produced and distributed, arguing that modern abundance is the result of collective human effort built up over generations. He critiques systems that concentrate food, housing, and resources in the hands of a few, while the majority struggle for survival. Through practical examples and historical analysis, the book explores how decentralized communities could meet everyone’s basic needs through voluntary cooperation and free association.&lt;/p&gt;
+&lt;p&gt;Unlike abstract political theory, this work focuses on everyday necessities — bread, shelter, clothing, and work — grounding its ideas in the material realities of ordinary people. Kropotkin discusses how agriculture, industry, and technology could be reorganized to serve human well-being rather than profit, offering a vision of social organization rooted in fairness, efficiency, and shared responsibility.&lt;/p&gt;
+&lt;p&gt;A foundational text of anarchist political philosophy, &lt;em&gt;The Conquest of Bread&lt;/em&gt; reflects Kropotkin’s background as a geographer, scientist, and social thinker. His emphasis on mutual aid and cooperation continues to influence discussions of anarchism, socialism, and alternative economic systems, making this book an essential read for anyone interested in radical political thought and social justice. This translation by Vanguard Press was first published in 1926.&lt;/p&gt;&lt;/div&gt;</summary>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Political%20Philosophy/peter-kropotkin_conquest-of-bread.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition/open-access"/>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/images/peter-kropotkin_conquest-of-bread.jpg" rel="http://opds-spec.org/image" type="image/jpeg"/>
+  </entry>
+  <entry>
+    <title>Leviathan</title>
+    <author><name>Thomas Hobbes</name></author>
+<category term="political-philosophy" label="Political Philosophy"/>
+    <category term="political-science----early-works-to-1800" label="Political science -- Early works to 1800"/>
+    <category term="state,-the----early-works-to-1800" label="State, The -- Early works to 1800"/>
+    <id>https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Political%20Philosophy/thomas-hobbes_leviathan.epub</id>
+    <updated>2026-12-23T10:42:57Z</updated>
+    <summary>Hobbes explores a vision of the ideal state, in which people cede certain freedoms to a sovereign power in exchange for security and stability.</summary>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Political%20Philosophy/thomas-hobbes_leviathan.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition/open-access"/>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/images/thomas-hobbes_leviathan.jpg" rel="http://opds-spec.org/image" type="image/jpeg"/>
   </entry>
   <entry>
     <title>The Iliad</title>
@@ -42,12 +94,11 @@
     <category term="epic-poetry,-greek----translations-into-english" label="Epic poetry, Greek -- Translations into English"/>
     <category term="achilles-(mythological-character)" label="Achilles (Mythological character)"/>
     <category term="trojan-war" label="Trojan War"/>
-    <id>https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Western%20Classics/homer-the-iliad.epub</id>
-    <updated>2025-10-12T22:04:40Z</updated>
+    <id>https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Western%20Classics/homer_the-iliad.epub</id>
+    <updated>2026-12-23T10:42:57Z</updated>
     <summary>An EPUB edition of The Iliad by Homer.</summary>
-    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Western%20Classics/homer-the-iliad.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition"/>
-    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Western%20Classics/homer-the-iliad.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition/open-access"/>
-    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/images/homer-the-iliad.jpg" rel="http://opds-spec.org/image" type="image/jpeg"/>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Western%20Classics/homer_the-iliad.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition/open-access"/>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/images/homer_the-iliad.jpg" rel="http://opds-spec.org/image" type="image/jpeg"/>
   </entry>
   <entry>
     <title>The Odyssey / Rendered into English prose for the use of those who cannot read the original</title>
@@ -56,48 +107,22 @@
     <category term="homer----translations-into-english" label="Homer -- Translations into English"/>
     <category term="epic-poetry,-greek----translations-into-english" label="Epic poetry, Greek -- Translations into English"/>
     <category term="odysseus,-king-of-ithaca-(mythological-character)" label="Odysseus, King of Ithaca (Mythological character)"/>
-    <id>https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Western%20Classics/homer-the-odyssey.epub</id>
-    <updated>2025-10-12T22:04:40Z</updated>
+    <id>https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Western%20Classics/homer_the-odyssey.epub</id>
+    <updated>2026-12-23T10:42:57Z</updated>
     <summary>An EPUB edition of The Odyssey / Rendered into English prose for the use of those who cannot read the original by Homer.</summary>
-    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Western%20Classics/homer-the-odyssey.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition"/>
-    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Western%20Classics/homer-the-odyssey.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition/open-access"/>
-    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/images/homer-the-odyssey.jpg" rel="http://opds-spec.org/image" type="image/jpeg"/>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Western%20Classics/homer_the-odyssey.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition/open-access"/>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/images/homer_the-odyssey.jpg" rel="http://opds-spec.org/image" type="image/jpeg"/>
   </entry>
   <entry>
     <title>The Complete Works of William Shakespeare</title>
     <author><name>William Shakespeare</name></author>
 <category term="western-classics" label="Western Classics"/>
     <category term="english-drama----early-modern-and-elizabethan,-1500-1600" label="English drama -- Early modern and Elizabethan, 1500-1600"/>
-    <id>https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Western%20Classics/the-complete-works-of-william-shakespeare.epub</id>
-    <updated>2025-10-12T22:04:40Z</updated>
+    <id>https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Western%20Classics/william-shakespeare_the-complete-works-of-william-shakespeare.epub</id>
+    <updated>2026-12-23T10:42:57Z</updated>
     <summary>An EPUB edition of The Complete Works of William Shakespeare by William Shakespeare.</summary>
-    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Western%20Classics/the-complete-works-of-william-shakespeare.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition"/>
-    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Western%20Classics/the-complete-works-of-william-shakespeare.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition/open-access"/>
-    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/images/the-complete-works-of-william-shakespeare.jpg" rel="http://opds-spec.org/image" type="image/jpeg"/>
-  </entry>
-  <entry>
-    <title>Pride and Prejudice</title>
-    <author><name>Jane Austen</name></author>
-<category term="romace" label="Romace"/>
-    <category term="fiction" label="Fiction"/>
-    <category term="romance" label="Romance"/>
-    <id>https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Romace/jane-austen-pride-and-prejudice.epub</id>
-    <updated>2025-10-12T22:04:40Z</updated>
-    <summary>An EPUB edition of Pride and Prejudice by Jane Austen.</summary>
-    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Romace/jane-austen-pride-and-prejudice.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition"/>
-    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Romace/jane-austen-pride-and-prejudice.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition/open-access"/>
-    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/images/jane-austen-pride-and-prejudice.jpg" rel="http://opds-spec.org/image" type="image/jpeg"/>
-  </entry>
-  <entry>
-    <title>The Kama Sutra in 200 positions</title>
-    <author><name>Andy Oliver</name></author>
-<category term="indian-classics" label="Indian Classics"/>
-    <id>https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Indian%20Classics/The-Kama-Sutra-in-200-positions.epub</id>
-    <updated>2025-10-12T22:04:40Z</updated>
-    <summary>An EPUB edition of The Kama Sutra in 200 positions by Andy Oliver.</summary>
-    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Indian%20Classics/The-Kama-Sutra-in-200-positions.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition"/>
-    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Indian%20Classics/The-Kama-Sutra-in-200-positions.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition/open-access"/>
-    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/images/The-Kama-Sutra-in-200-positions.jpg" rel="http://opds-spec.org/image" type="image/jpeg"/>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Western%20Classics/william-shakespeare_the-complete-works-of-william-shakespeare.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition/open-access"/>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/images/william-shakespeare_the-complete-works-of-william-shakespeare.jpg" rel="http://opds-spec.org/image" type="image/jpeg"/>
   </entry>
   <entry>
     <title>The Song Celestial: A Poetic Version of the Bhagavad Gita</title>
@@ -108,14 +133,13 @@
     <category term="poetry" label="Poetry"/>
     <category term="poetry_epic" label="Poetry_Epic"/>
     <id>https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Indian%20Classics/edwin-arnold_bhagavad-gita.epub</id>
-    <updated>2025-10-12T22:04:40Z</updated>
+    <updated>2026-12-23T10:42:57Z</updated>
     <summary>&lt;div&gt;
 &lt;h2&gt;Description&lt;/h2&gt;
 &lt;p&gt;The Song Celestial: A Poetic Version of the Bhagavad Gita is a poetic rendition of the Bhagavad Gita, an ancient Hindu scripture that is part of the Indian epic, the Mahabharata. Arnold&#x27;s rendition captures the essence and philosophical depth of the original text while presenting it in a format accessible to Western readers. He sought to convey the spiritual teachings and profound wisdom of the Gita through poetic language and imagery. The Bhagavad Gita itself is a dialogue between Prince Arjuna and the god Krishna, who serves as his charioteer. Set on the battlefield of Kurukshetra, the Gita addresses the moral and philosophical dilemmas faced by Arjuna as he grapples with the prospect of fighting in a righteous but emotionally challenging war. The teachings of the Bhagavad Gita cover a wide range of topics, including duty (dharma), righteousness, devotion, selflessness, and the nature of reality. It presents various paths to spiritual liberation, emphasizing the importance of selfless action (karma yoga), devotion to God (bhakti yoga), and the pursuit of knowledge (jnana yoga).&lt;/p&gt;
 &lt;p&gt;Part of the &lt;a href=&quot;https://www.globalgreyebooks.com/harvard-classics-list.html&quot;&gt;Harvard Classics&lt;/a&gt; set.&lt;/p&gt;
 &lt;p&gt;This book has 20,223 words, and was originally published in 1885.&lt;/p&gt;
 &lt;p style=&quot;font-style: italic&quot;&gt;&lt;strong&gt;Production notes: &lt;/strong&gt;This ebook of The Song Celestial: A Poetic Version of the Bhagavad Gita was published by Global Grey in 2018, and updated on the 17th April 2024. The artwork used for the cover is &#x27;Arjuna kneels before his charioteer, Krishna&#x27; by an unknown artist.&lt;/p&gt;&lt;/div&gt;</summary>
-    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Indian%20Classics/edwin-arnold_bhagavad-gita.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition"/>
     <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Indian%20Classics/edwin-arnold_bhagavad-gita.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition/open-access"/>
     <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/images/edwin-arnold_bhagavad-gita.jpg" rel="http://opds-spec.org/image" type="image/jpeg"/>
   </entry>
@@ -125,13 +149,93 @@
 <category term="indian-classics" label="Indian Classics"/>
     <category term="hinduism" label="Hinduism"/>
     <id>https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Indian%20Classics/romesh-c-dutt_ramayana-and-mahabharata.epub</id>
-    <updated>2025-10-12T22:04:40Z</updated>
+    <updated>2026-12-23T10:42:57Z</updated>
     <summary>&lt;div&gt;
 &lt;h2&gt;Description&lt;/h2&gt;
 &lt;p&gt;The Ramayana and Mahabharata is a book by Romesh C. Dutt, first published in 1899. In this work, Dutt retells the two great Sanskrit epics of ancient India—the Ramayana and the Mahabharata—in concise English verse. Aimed at introducing these foundational stories to a Western audience, the book preserves the spirit and grandeur of the originals while presenting them in a format accessible to readers unfamiliar with Indian literature or mythology. Romesh Dutt, a prominent Indian civil servant and literary figure, sought to bridge cultural gaps by bringing Indian epic traditions into the literary mainstream. His work played a significant role during the late 19th and early 20th centuries in promoting an understanding of India’s cultural heritage. The retellings focus on the moral, philosophical, and heroic dimensions of the tales, offering readers timeless themes of duty, conflict, loyalty, and destiny. The book has been influential in shaping early English-language interpretations of Indian epics and remains a valuable resource for students and general readers alike&lt;/p&gt;&lt;/div&gt;</summary>
-    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Indian%20Classics/romesh-c-dutt_ramayana-and-mahabharata.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition"/>
     <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Indian%20Classics/romesh-c-dutt_ramayana-and-mahabharata.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition/open-access"/>
     <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/images/romesh-c-dutt_ramayana-and-mahabharata.jpg" rel="http://opds-spec.org/image" type="image/jpeg"/>
+  </entry>
+  <entry>
+    <title>The Kama Sutra of Vatsyayana</title>
+    <author><name>Vatsyayana</name></author>
+<category term="indian-classics" label="Indian Classics"/>
+    <category term="love" label="Love"/>
+    <id>https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Indian%20Classics/vatsyayana_kama-sutra.epub</id>
+    <updated>2026-12-23T10:42:57Z</updated>
+    <summary>An EPUB edition of The Kama Sutra of Vatsyayana by Vatsyayana.</summary>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Indian%20Classics/vatsyayana_kama-sutra.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition/open-access"/>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/images/vatsyayana_kama-sutra.jpg" rel="http://opds-spec.org/image" type="image/jpeg"/>
+  </entry>
+  <entry>
+    <title>Gulliver’s Travels</title>
+    <author><name>Jonathan Swift</name></author>
+<category term="fiction" label="Fiction"/>
+    <category term="fantasy-fiction" label="Fantasy fiction"/>
+    <category term="satire" label="Satire"/>
+    <category term="travelers----fiction" label="Travelers -- Fiction"/>
+    <category term="gulliver,-lemuel-(fictitious-character)----fiction" label="Gulliver, Lemuel (Fictitious character) -- Fiction"/>
+    <category term="voyages,-imaginary----early-works-to-1800" label="Voyages, Imaginary -- Early works to 1800"/>
+    <id>https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Fiction/jonathan-swift_gullivers-travels.epub</id>
+    <updated>2026-12-23T10:42:57Z</updated>
+    <summary>An Englishman travels to fictional islands where he meets tiny people, giants, magicians and talking horses.</summary>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Fiction/jonathan-swift_gullivers-travels.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition/open-access"/>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/images/jonathan-swift_gullivers-travels.jpg" rel="http://opds-spec.org/image" type="image/jpeg"/>
+  </entry>
+  <entry>
+    <title>On War</title>
+    <author><name>Carl von Clausewitz</name></author>
+<category term="military-theory" label="Military Theory"/>
+    <category term="military" label="Military"/>
+    <category term="war" label="War"/>
+    <id>https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Military%20Theory/carl-von-clausewitz_on-war.epub</id>
+    <updated>2026-12-23T10:42:57Z</updated>
+    <summary>&lt;div&gt;
+&lt;h2&gt;Description&lt;/h2&gt;
+&lt;p&gt;On War (Vom Kriege) is a seminal work on military strategy and theory written by the Prussian military theorist Carl von Clausewitz, and published posthumously by his wife in 1832. The book explores the nature of war, its complexities, and the principles that govern it. Clausewitz begins by discussing the essence of war, then introduces the concept of the trinity of war, which consists of the government, the military, and the people, he emphasizes the inevitability of friction in war, which includes the uncertainties, fog, and challenges that can disrupt military plans. The book then delves into the differences between strategy (the overall plan for achieving political goals) and tactics (the specific methods used in battle). Throughout, Clausewitz stresses that war is a tool of statecraft and should serve the interests of the state. Known for its deep philosophical insights into the nature of conflict, On War has had a profound influence on military thought and strategy and Clausewitz&#x27;s ideas continue to be studied and debated by military professionals, scholars, and strategists to this day.&lt;/p&gt;
+&lt;p&gt;This book has 107,204 words, and was originally published in 1832. This translation by J. J. Graham was originally published in 1874.&lt;/p&gt;
+&lt;p style=&quot;font-style: italic&quot;&gt;&lt;strong&gt;Production notes: &lt;/strong&gt;This ebook of On War was published by Global Grey in 2019, and updated on the 12th September 2023. The artwork used for the cover is &#x27;Napoleon at the Battle of Rivoli&#x27; by Henri Félix Emmanuel Philippoteaux.&lt;/p&gt;&lt;/div&gt;</summary>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Military%20Theory/carl-von-clausewitz_on-war.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition/open-access"/>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/images/carl-von-clausewitz_on-war.jpg" rel="http://opds-spec.org/image" type="image/jpeg"/>
+  </entry>
+  <entry>
+    <title>Math In Society</title>
+    <author><name>David Lippman</name></author>
+<category term="mathematics" label="Mathematics"/>
+    <id>https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Mathematics/david-lippman_math-in-society.pdf</id>
+    <updated>2026-12-23T10:42:57Z</updated>
+    <summary>A PDF edition of Math In Society by David Lippman.</summary>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Mathematics/david-lippman_math-in-society.pdf" type="application/pdf" rel="http://opds-spec.org/acquisition/open-access"/>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/images/david-lippman_math-in-society.jpg" rel="http://opds-spec.org/image" type="image/jpeg"/>
+  </entry>
+  <entry>
+    <title>Bushido, The Soul of Japan</title>
+    <author><name>Inazo Nitobe</name></author>
+<category term="japanese-classics" label="Japanese Classics"/>
+    <category term="eastern-philosophy-and-religion" label="Eastern Philosophy and Religion"/>
+    <id>https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Japanese%20Classics/inazo-nitobe_bushido-the-soul-of-japan.epub</id>
+    <updated>2026-12-23T10:42:57Z</updated>
+    <summary>&lt;div&gt;
+&lt;h2&gt;Description&lt;/h2&gt;
+&lt;p&gt;Bushido: The Soul of Japan is a book by Inazō Nitobe, first published in 1899, offering a thoughtful exploration of the samurai code and Japanese ethical tradition. It sets out the virtues historically attributed to bushido — rectitude (justice), courage, benevolence, politeness, sincerity, honour and loyalty — and discusses their roots in Confucianism, Buddhism, Shintoism, and the evolving culture of feudal Japan. Nitobe wrote it in English for a Western audience, aiming to explain how these warrior ideals shaped Japanese society and its sense of moral duty. The book has had considerable influence, helping Western readers better understand Japan during a crucial period of modernization and interaction with the West. It has been read by figures of politics, education, and culture, and helped popularise ideas of samurai ethics as more than martial values: as a framework of character and honour. At the same time, it has attracted critical discussion over how much of the idealised Bushido presented is historical vs. interpretive, especially as modern scholarship examines the variety and evolution of samurai codes.&lt;/p&gt;&lt;/div&gt;</summary>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Japanese%20Classics/inazo-nitobe_bushido-the-soul-of-japan.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition/open-access"/>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/images/inazo-nitobe_bushido-the-soul-of-japan.jpg" rel="http://opds-spec.org/image" type="image/jpeg"/>
+  </entry>
+  <entry>
+    <title>Shinto, the Way of the Gods</title>
+    <author><name>W. G. Aston</name></author>
+<category term="japanese-classics" label="Japanese Classics"/>
+    <category term="eastern-religions" label="Eastern-Religions"/>
+    <category term="shinto" label="Shinto"/>
+    <id>https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Japanese%20Classics/w-g-aston_shinto-the-way-of-the-gods.epub</id>
+    <updated>2026-12-23T10:42:57Z</updated>
+    <summary>&lt;div&gt;
+&lt;h2&gt;Description&lt;/h2&gt;
+&lt;p&gt;Shinto, the Way of the Gods is a book by William George Aston, first published in 1905. The author was a scholar-expert in the language and history of Japan and Korea and served in the British consular service in Tokyo, Kobe and Nagasaki. Chapter subjects include: Materials for the Study of Shinto; Personification; Deification of Men; Functions of Gods; Myth; The Mythical Narrative; Nature-Deities; Man-Deities; The Priesthood; Worship; Morals, Law, and Purity; Ceremonial; Magic, Divination, Inspiration; and, Decay of Shinto.&lt;/p&gt;
+&lt;p&gt;This book has 114,151 words, and was originally published in 1905.&lt;/p&gt;
+&lt;p style=&quot;font-style: italic&quot;&gt;&lt;strong&gt;Production notes: &lt;/strong&gt;This ebook of Shinto, the Way of the Gods was published by Global Grey on the 11th May 2018, and updated on the 5th June 2023. The artwork used for the cover is &#x27;The Japanese Footbridge and the Water Lily Pool&#x27; by Claude Monet.&lt;/p&gt;&lt;/div&gt;</summary>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Japanese%20Classics/w-g-aston_shinto-the-way-of-the-gods.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition/open-access"/>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/images/w-g-aston_shinto-the-way-of-the-gods.jpg" rel="http://opds-spec.org/image" type="image/jpeg"/>
   </entry>
   <entry>
     <title>The Art of War</title>
@@ -142,69 +246,56 @@
     <category term="history_wars" label="History_Wars"/>
     <category term="society" label="Society"/>
     <id>https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Chinese%20Classics/sun-tzu_art-of-war.epub</id>
-    <updated>2025-10-12T22:04:40Z</updated>
+    <updated>2026-12-23T10:42:58Z</updated>
     <summary>&lt;div&gt;
 &lt;h2&gt;Description&lt;/h2&gt;
 &lt;p&gt;The Art Of War by the ancient Chinese military strategist Sun Tzu was first written around the 5th century BC. It is the oldest military treatise in the world, and to this day, remains the most influential strategy text in East Asian warfare. The book is comprised of thirteen chapters with each one being devoted to a specific set of skills and how to use them in war. Explaining everything from laying initial plans, to defense, the economy of war, the use of creativity, the need for flexibility, the use of spies, common situations, and more, The Art of War really is a complete treatise on military strategy. In addition, the rules within it have also been applied to diverse areas such as business, sport, and legal tactics. This edition, translated by Lionel Giles, was the first English translation, and includes an introduction and critical notes.&lt;/p&gt;
 &lt;p&gt;Part of &lt;a href=&quot;https://www.globalgreyebooks.com/neil-degrasse-tyson-list-of-books.html&quot;&gt;Neil deGrasse Tyson&#x27;s Essential Book List&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;This book has 81,509 words. This translation by Lionel Giles was originally published in 1910.&lt;/p&gt;
 &lt;p style=&quot;font-style: italic&quot;&gt;&lt;strong&gt;Production notes: &lt;/strong&gt;This ebook of The Art of War was published by Global Grey on the 12th January 2021, and updated on the 30th March 2023. The artwork used for the cover is &#x27;Ha Guoxing&#x27; by an unknown artist.&lt;/p&gt;&lt;/div&gt;</summary>
-    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Chinese%20Classics/sun-tzu_art-of-war.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition"/>
     <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Chinese%20Classics/sun-tzu_art-of-war.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition/open-access"/>
     <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/images/sun-tzu_art-of-war.jpg" rel="http://opds-spec.org/image" type="image/jpeg"/>
   </entry>
   <entry>
-    <title>Bushido, The Soul of Japan</title>
-    <author><name>Inazo Nitobe</name></author>
-<category term="japnese-classics" label="Japnese Classics"/>
-    <category term="eastern-philosophy-and-religion" label="Eastern Philosophy and Religion"/>
-    <id>https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Japnese%20Classics/inazo-nitobe_bushido-the-soul-of-japan.epub</id>
-    <updated>2025-10-12T22:04:40Z</updated>
-    <summary>&lt;div&gt;
-&lt;h2&gt;Description&lt;/h2&gt;
-&lt;p&gt;Bushido: The Soul of Japan is a book by Inazō Nitobe, first published in 1899, offering a thoughtful exploration of the samurai code and Japanese ethical tradition. It sets out the virtues historically attributed to bushido — rectitude (justice), courage, benevolence, politeness, sincerity, honour and loyalty — and discusses their roots in Confucianism, Buddhism, Shintoism, and the evolving culture of feudal Japan. Nitobe wrote it in English for a Western audience, aiming to explain how these warrior ideals shaped Japanese society and its sense of moral duty. The book has had considerable influence, helping Western readers better understand Japan during a crucial period of modernization and interaction with the West. It has been read by figures of politics, education, and culture, and helped popularise ideas of samurai ethics as more than martial values: as a framework of character and honour. At the same time, it has attracted critical discussion over how much of the idealised Bushido presented is historical vs. interpretive, especially as modern scholarship examines the variety and evolution of samurai codes.&lt;/p&gt;&lt;/div&gt;</summary>
-    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Japnese%20Classics/inazo-nitobe_bushido-the-soul-of-japan.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition"/>
-    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Japnese%20Classics/inazo-nitobe_bushido-the-soul-of-japan.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition/open-access"/>
-    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/images/inazo-nitobe_bushido-the-soul-of-japan.jpg" rel="http://opds-spec.org/image" type="image/jpeg"/>
+    <title>Conceptual Physics</title>
+    <author><name>Benjamin Crowell</name></author>
+<category term="science" label="Science"/>
+    <id>https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Science/benjamin-crowell_conceptual-physics.pdf</id>
+    <updated>2026-12-23T10:42:58Z</updated>
+    <summary>A PDF edition of Conceptual Physics by Benjamin Crowell.</summary>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Science/benjamin-crowell_conceptual-physics.pdf" type="application/pdf" rel="http://opds-spec.org/acquisition/open-access"/>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/images/benjamin-crowell_conceptual-physics.jpg" rel="http://opds-spec.org/image" type="image/jpeg"/>
   </entry>
   <entry>
-    <title>Shinto, the Way of the Gods</title>
-    <author><name>W. G. Aston</name></author>
-<category term="japnese-classics" label="Japnese Classics"/>
-    <category term="eastern-religions" label="Eastern-Religions"/>
-    <category term="shinto" label="Shinto"/>
-    <id>https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Japnese%20Classics/w-g-aston_shinto-the-way-of-the-gods.epub</id>
-    <updated>2025-10-12T22:04:40Z</updated>
-    <summary>&lt;div&gt;
-&lt;h2&gt;Description&lt;/h2&gt;
-&lt;p&gt;Shinto, the Way of the Gods is a book by William George Aston, first published in 1905. The author was a scholar-expert in the language and history of Japan and Korea and served in the British consular service in Tokyo, Kobe and Nagasaki. Chapter subjects include: Materials for the Study of Shinto; Personification; Deification of Men; Functions of Gods; Myth; The Mythical Narrative; Nature-Deities; Man-Deities; The Priesthood; Worship; Morals, Law, and Purity; Ceremonial; Magic, Divination, Inspiration; and, Decay of Shinto.&lt;/p&gt;
-&lt;p&gt;This book has 114,151 words, and was originally published in 1905.&lt;/p&gt;
-&lt;p style=&quot;font-style: italic&quot;&gt;&lt;strong&gt;Production notes: &lt;/strong&gt;This ebook of Shinto, the Way of the Gods was published by Global Grey on the 11th May 2018, and updated on the 5th June 2023. The artwork used for the cover is &#x27;The Japanese Footbridge and the Water Lily Pool&#x27; by Claude Monet.&lt;/p&gt;&lt;/div&gt;</summary>
-    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Japnese%20Classics/w-g-aston_shinto-the-way-of-the-gods.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition"/>
-    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Japnese%20Classics/w-g-aston_shinto-the-way-of-the-gods.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition/open-access"/>
-    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/images/w-g-aston_shinto-the-way-of-the-gods.jpg" rel="http://opds-spec.org/image" type="image/jpeg"/>
+    <title>Pride and Prejudice</title>
+    <author><name>Jane Austen</name></author>
+<category term="fiction" label="Fiction"/>
+    <category term="romance" label="Romance"/>
+    <id>https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Romance/jane-austen_pride-and-prejudice.epub</id>
+    <updated>2026-12-23T10:42:58Z</updated>
+    <summary>An EPUB edition of Pride and Prejudice by Jane Austen.</summary>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Romance/jane-austen_pride-and-prejudice.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition/open-access"/>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/images/jane-austen_pride-and-prejudice.jpg" rel="http://opds-spec.org/image" type="image/jpeg"/>
   </entry>
   <entry>
     <title>1984</title>
     <author><name>Unknown</name></author>
 <category term="dystopian-fiction" label="Dystopian Fiction"/>
-    <id>https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Dystopian%20Fiction/george-orwell-1984.epub</id>
-    <updated>2025-10-12T22:04:40Z</updated>
+    <id>https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Dystopian%20Fiction/george-orwell_1984.epub</id>
+    <updated>2026-12-23T10:42:58Z</updated>
     <summary>An EPUB edition of 1984 by Unknown.</summary>
-    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Dystopian%20Fiction/george-orwell-1984.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition"/>
-    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Dystopian%20Fiction/george-orwell-1984.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition/open-access"/>
-    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/images/george-orwell-1984.jpg" rel="http://opds-spec.org/image" type="image/jpeg"/>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Dystopian%20Fiction/george-orwell_1984.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition/open-access"/>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/images/george-orwell_1984.jpg" rel="http://opds-spec.org/image" type="image/jpeg"/>
   </entry>
   <entry>
     <title>Animal Farm</title>
     <author><name>George Orwell</name></author>
 <category term="dystopian-fiction" label="Dystopian Fiction"/>
-    <id>https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Dystopian%20Fiction/george-orwell-animal-farm.epub</id>
-    <updated>2025-10-12T22:04:40Z</updated>
+    <id>https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Dystopian%20Fiction/george-orwell_animal-farm.epub</id>
+    <updated>2026-12-23T10:42:58Z</updated>
     <summary>An EPUB edition of Animal Farm by George Orwell.</summary>
-    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Dystopian%20Fiction/george-orwell-animal-farm.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition"/>
-    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Dystopian%20Fiction/george-orwell-animal-farm.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition/open-access"/>
-    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/images/george-orwell-animal-farm.jpg" rel="http://opds-spec.org/image" type="image/jpeg"/>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Dystopian%20Fiction/george-orwell_animal-farm.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition/open-access"/>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/images/george-orwell_animal-farm.jpg" rel="http://opds-spec.org/image" type="image/jpeg"/>
   </entry>
   <entry>
     <title>Meditations</title>
@@ -212,7 +303,7 @@
 <category term="classics" label="Classics"/>
     <category term="philosophy" label="Philosophy"/>
     <id>https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Philosophy/marcus-aurelius_meditations.epub</id>
-    <updated>2025-10-12T22:04:40Z</updated>
+    <updated>2026-12-23T10:42:58Z</updated>
     <summary>&lt;div&gt;
 &lt;h2&gt;Description&lt;/h2&gt;
 &lt;p&gt;Meditations is a personal diary written by the Roman Emperor Marcus Aurelius. It was written primarily as a source of personal guidance and philosophical reflection for the emperor himself, but its lasting impact and widespread popularity have made it one of the great works of Stoic philosophy. The book is divided into twelve books, each consisting of short reflections and musings on various aspects of life, such as death, the meaning of existence, human relationships, and the nature of the universe. Throughout the book, Marcus emphasizes the importance of living a virtuous life, detached from worldly distractions and focused on wisdom, justice, and fortitude. He encourages readers to cultivate a serene state of mind, accepting whatever happens and focusing on what is within one&#x27;s control. In addition to its philosophical insights, Meditations is also notable for its portrayal of Marcus as a Stoic philosopher-king. It provides a unique glimpse into the mind and values of one of the most powerful leaders in Roman history and reveals the central role that Stoicism played in shaping the emperor&#x27;s character and worldview. The work continues to be widely read and studied by scholars and general readers alike, and it is considered one of the foundational works of Western philosophy.&lt;/p&gt;
@@ -220,8 +311,17 @@
 &lt;p&gt;Part of the &lt;a href=&quot;https://www.globalgreyebooks.com/harvard-classics-list.html&quot;&gt;Harvard Classics&lt;/a&gt; set.&lt;/p&gt;
 &lt;p&gt;This book has 73,587 words. This translation by George Long was originally published in 1889.&lt;/p&gt;
 &lt;p style=&quot;font-style: italic&quot;&gt;&lt;strong&gt;Production notes: &lt;/strong&gt;This ebook of Meditations was published by Global Grey in 2019, and updated on the 10th February 2023. The artwork used for the cover is &#x27;Last Words of the Emperor Marcus Aurelius&#x27; - by Eugène Delacroix.&lt;/p&gt;&lt;/div&gt;</summary>
-    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Philosophy/marcus-aurelius_meditations.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition"/>
     <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Philosophy/marcus-aurelius_meditations.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition/open-access"/>
     <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/images/marcus-aurelius_meditations.jpg" rel="http://opds-spec.org/image" type="image/jpeg"/>
+  </entry>
+  <entry>
+    <title>The Republic</title>
+    <author><name>Plato</name></author>
+<category term="philosophy" label="Philosophy"/>
+    <id>https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Philosophy/plato_the-republic.epub</id>
+    <updated>2026-12-23T10:42:58Z</updated>
+    <summary>An EPUB edition of The Republic by Plato.</summary>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/ebooks/Philosophy/plato_the-republic.epub" type="application/epub+zip" rel="http://opds-spec.org/acquisition/open-access"/>
+    <link href="https://raw.githubusercontent.com/codenestduo/featured-ebooks/main/images/plato_the-republic.jpg" rel="http://opds-spec.org/image" type="image/jpeg"/>
   </entry>
 </feed>
